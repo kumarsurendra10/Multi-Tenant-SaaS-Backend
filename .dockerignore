@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+.git
+.env
+.venv
+venv
+tests
+.pytest_cache
+*.db
+README.md
